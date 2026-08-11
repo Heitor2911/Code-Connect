@@ -42,15 +42,9 @@ export const Aside = () => {
                         <IconInfo />
                         Sobre nós
                     </AsideLink>
-                </li>
+                </li>       
                 <li>
-                    <AsideLink href="/auth/login">
-                        <IconLogin />
-                        Login
-                    </AsideLink>
-                </li>
-                <li>
-                    <AsideLink href="#">
+                    <AsideLink href="/auth/logout">
                         <IconLogin />
                         Logout
                     </AsideLink>
